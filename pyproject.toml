@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "streamforge-async"
+version = "0.1.0"
+description = "Dependency-free asyncio task scheduling and retry helpers"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+keywords = ["asyncio", "scheduler", "retry", "backoff"]
+classifiers = ["Development Status :: 3 - Alpha", "Programming Language :: Python :: 3", "Framework :: AsyncIO"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
